@@ -1,58 +1,69 @@
 {
-  "last_updated": "2026-12-21 04:03:10",
+  "last_updated": "2026-12-21 12:35:59",
   "datasets": {
-    "NaN": {},
-    "23-12-2026": {
+    "22-12-2026": {
       "production_summary": [
         {
           "Flavor": "Strawberry",
-          "Total Qty": 45
+          "Total Qty": 108
         },
         {
           "Flavor": "Kiwi",
-          "Total Qty": 45
+          "Total Qty": 108
         },
         {
           "Flavor": "Lychee",
-          "Total Qty": 34
+          "Total Qty": 92
         },
         {
           "Flavor": "Mango",
-          "Total Qty": 45
+          "Total Qty": 108
         },
         {
           "Flavor": "Blueberry",
-          "Total Qty": 18
+          "Total Qty": 88
         },
         {
           "Flavor": "Peach",
-          "Total Qty": 24
+          "Total Qty": 54
         },
         {
           "Flavor": "Blueberry Cheese",
-          "Total Qty": 37
+          "Total Qty": 130
         },
         {
           "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 35
+          "Total Qty": 124
         },
         {
           "Flavor": "Matcha",
-          "Total Qty": 16
+          "Total Qty": 8
         },
         {
           "Flavor": "Earl Grey",
+          "Total Qty": 8
+        },
+        {
+          "Flavor": "Chocolate Hazelnut",
           "Total Qty": 16
+        },
+        {
+          "Flavor": "Chocolate Pistachio",
+          "Total Qty": 16
+        },
+        {
+          "Flavor": "Musang King Tart (3pcs)",
+          "Total Qty": 4
         }
       ],
       "total_summary": [
         {
           "Category": "Total Custard Tarts",
-          "Total": 211.0
+          "Total": 558.0
         },
         {
           "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 72.0
+          "Total": 254.0
         },
         {
           "Category": "Cheese (Lemon & Strawberry)",
@@ -64,11 +75,11 @@
         },
         {
           "Category": "Total Cheese Tarts",
-          "Total": 72.0
+          "Total": 254.0
         },
         {
           "Category": "Total No. of Premium",
-          "Total": 32.0
+          "Total": 48.0
         },
         {
           "Category": "Total No. of Christmas",
@@ -76,17 +87,17 @@
         },
         {
           "Category": "Total Tart Shells Required",
-          "Total": 315.0
+          "Total": 860.0
         },
         {
           "Category": "Approx Butter Required (kg)",
-          "Total": 4.5
+          "Total": 12.286
         }
       ],
       "box_summary": [
         {
           "Item Name": "Assorted Tarts - 25pcs",
-          "Total Boxes": 1
+          "Total Boxes": 2
         },
         {
           "Item Name": "Assorted Tarts - 36pcs",
@@ -94,48 +105,98 @@
         },
         {
           "Item Name": "Cheese Tarts - 25pcs",
+          "Total Boxes": 6
+        },
+        {
+          "Item Name": "Cheese Tarts - 36pcs",
           "Total Boxes": 2
         },
         {
           "Item Name": "Fruit Tarts - 16pcs",
-          "Total Boxes": 4
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Fruit Tarts - 25pcs",
+          "Total Boxes": 8
         },
         {
           "Item Name": "Fruit Tarts - 36pcs",
-          "Total Boxes": 3
+          "Total Boxes": 8
         },
         {
-          "Item Name": "Tea par tea",
+          "Item Name": "Chocolate Bliss",
           "Total Boxes": 2
         },
         {
+          "Item Name": "Tea par tea",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Candles - Gold (6pcs)",
+          "Total Boxes": 1
+        },
+        {
           "Item Name": "Christmas Tarts 2026 - 1 set",
+          "Total Boxes": 6
+        },
+        {
+          "Item Name": "Christmas Tarts 2026 - 3 sets",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Musang King Tart (3pcs)",
           "Total Boxes": 4
         },
         {
+          "Item Name": "Toppers - Happy Birthday",
+          "Total Boxes": 1
+        },
+        {
           "Item Name": "ALL",
-          "Total Boxes": 17
+          "Total Boxes": 44
         }
       ],
       "party_summary": [
         {
+          "Item Name": "Grand Party Set - Type A: 36 Fruit + 36 Fruit + 25 Cheese",
+          "Total Party Sets": 1
+        },
+        {
           "Item Name": "Party Set - Type A: 36 Fruit + 25 Cheese",
+          "Total Party Sets": 1
+        },
+        {
+          "Item Name": "Party Set - Type B: 36 Cheese + 25 Fruit",
           "Total Party Sets": 2
         }
       ],
       "order_ids": [
-        "#28909",
-        "#29776",
-        "#30023",
-        "#30915",
-        "#31512",
-        "#31534",
-        "#31609",
-        "#31806",
-        "#31816",
-        "#32023",
-        "#32037",
-        "#32043"
+        "#30022",
+        "#30804",
+        "#30819",
+        "#31164",
+        "#31167",
+        "#31193",
+        "#31379",
+        "#31547",
+        "#31666",
+        "#31768",
+        "#32001",
+        "#32012",
+        "#32013",
+        "#32014",
+        "#32021",
+        "#32035",
+        "#32044",
+        "#32082",
+        "#32090",
+        "#32092",
+        "#32094",
+        "#32107",
+        "#32132",
+        "#32138",
+        "#32140",
+        "#32157"
       ]
     },
     "24-12-2026": {
@@ -166,27 +227,27 @@
         },
         {
           "Flavor": "Blueberry Cheese",
-          "Total Qty": 128
+          "Total Qty": 136
         },
         {
           "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 108
+          "Total Qty": 116
         },
         {
           "Flavor": "Passion Fruit",
-          "Total Qty": 56
+          "Total Qty": 64
         },
         {
           "Flavor": "Lemon Cheese",
-          "Total Qty": 40
+          "Total Qty": 48
         },
         {
           "Flavor": "Matcha",
-          "Total Qty": 88
+          "Total Qty": 96
         },
         {
           "Flavor": "Earl Grey",
-          "Total Qty": 88
+          "Total Qty": 96
         },
         {
           "Flavor": "Strawberry Cheesecake",
@@ -220,11 +281,11 @@
         },
         {
           "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 236.0
+          "Total": 252.0
         },
         {
           "Category": "Cheese (Lemon & Strawberry)",
-          "Total": 64.0
+          "Total": 72.0
         },
         {
           "Category": "Cheese (Apple Crumble)",
@@ -232,11 +293,11 @@
         },
         {
           "Category": "Total Cheese Tarts",
-          "Total": 300.0
+          "Total": 324.0
         },
         {
           "Category": "Total No. of Premium",
-          "Total": 448.0
+          "Total": 480.0
         },
         {
           "Category": "Total No. of Christmas",
@@ -244,16 +305,20 @@
         },
         {
           "Category": "Total Tart Shells Required",
-          "Total": 1557.0
+          "Total": 1605.0
         },
         {
           "Category": "Approx Butter Required (kg)",
-          "Total": 22.243
+          "Total": 22.929
         }
       ],
       "box_summary": [
         {
           "Item Name": "Assorted Tarts - 36pcs",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Cheese Tarts - 16pcs",
           "Total Boxes": 1
         },
         {
@@ -290,7 +355,7 @@
         },
         {
           "Item Name": "The Tropical",
-          "Total Boxes": 3
+          "Total Boxes": 4
         },
         {
           "Item Name": "The Tropical - Lemon Cheese only",
@@ -302,7 +367,7 @@
         },
         {
           "Item Name": "Tea par tea",
-          "Total Boxes": 11
+          "Total Boxes": 12
         },
         {
           "Item Name": "Candles - Gold (6pcs)",
@@ -310,7 +375,7 @@
         },
         {
           "Item Name": "Christmas Tarts 2026 - 1 set",
-          "Total Boxes": 11
+          "Total Boxes": 13
         },
         {
           "Item Name": "Mixed Berries Almond Tart - 9\" / Candle & Knife",
@@ -326,7 +391,7 @@
         },
         {
           "Item Name": "ALL",
-          "Total Boxes": 88
+          "Total Boxes": 93
         }
       ],
       "party_summary": [
@@ -390,66 +455,78 @@
         "#32010",
         "#32026",
         "#32038",
-        "#32041"
+        "#32041",
+        "#32061",
+        "#32101",
+        "#32125",
+        "#32154"
       ]
     },
     "25-12-2026": {
       "production_summary": [
         {
           "Flavor": "Strawberry",
-          "Total Qty": 217
+          "Total Qty": 241
         },
         {
           "Flavor": "Kiwi",
-          "Total Qty": 217
+          "Total Qty": 241
         },
         {
           "Flavor": "Lychee",
-          "Total Qty": 178
+          "Total Qty": 202
         },
         {
           "Flavor": "Mango",
-          "Total Qty": 217
+          "Total Qty": 241
         },
         {
           "Flavor": "Blueberry",
-          "Total Qty": 146
+          "Total Qty": 158
         },
         {
           "Flavor": "Peach",
-          "Total Qty": 120
+          "Total Qty": 132
         },
         {
           "Flavor": "Blueberry Cheese",
-          "Total Qty": 112
+          "Total Qty": 125
         },
         {
           "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 109
+          "Total Qty": 121
         },
         {
           "Flavor": "Passion Fruit",
-          "Total Qty": 32
+          "Total Qty": 40
         },
         {
           "Flavor": "Lemon Cheese",
-          "Total Qty": 32
+          "Total Qty": 40
         },
         {
           "Flavor": "Matcha",
-          "Total Qty": 48
+          "Total Qty": 56
         },
         {
           "Flavor": "Earl Grey",
-          "Total Qty": 48
+          "Total Qty": 56
+        },
+        {
+          "Flavor": "Strawberry Cheesecake",
+          "Total Qty": 8
+        },
+        {
+          "Flavor": "Blueberry Almond",
+          "Total Qty": 8
         },
         {
           "Flavor": "Chocolate Hazelnut",
-          "Total Qty": 16
+          "Total Qty": 24
         },
         {
           "Flavor": "Chocolate Pistachio",
-          "Total Qty": 16
+          "Total Qty": 24
         },
         {
           "Flavor": "Mixed Berries Almond Tart 7\" / No Candle & Knife",
@@ -475,15 +552,15 @@
       "total_summary": [
         {
           "Category": "Total Custard Tarts",
-          "Total": 1095.0
+          "Total": 1215.0
         },
         {
           "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 221.0
+          "Total": 246.0
         },
         {
           "Category": "Cheese (Lemon & Strawberry)",
-          "Total": 32.0
+          "Total": 48.0
         },
         {
           "Category": "Cheese (Apple Crumble)",
@@ -491,11 +568,11 @@
         },
         {
           "Category": "Total Cheese Tarts",
-          "Total": 253.0
+          "Total": 294.0
         },
         {
           "Category": "Total No. of Premium",
-          "Total": 192.0
+          "Total": 256.0
         },
         {
           "Category": "Total No. of Christmas",
@@ -503,11 +580,11 @@
         },
         {
           "Category": "Total Tart Shells Required",
-          "Total": 1508.0
+          "Total": 1717.0
         },
         {
           "Category": "Approx Butter Required (kg)",
-          "Total": 21.543
+          "Total": 24.529
         }
       ],
       "box_summary": [
@@ -525,7 +602,7 @@
         },
         {
           "Item Name": "Cheese Tarts - 25pcs",
-          "Total Boxes": 3
+          "Total Boxes": 4
         },
         {
           "Item Name": "Cheese Tarts - 36pcs",
@@ -533,7 +610,7 @@
         },
         {
           "Item Name": "Fruit Tarts - 16pcs",
-          "Total Boxes": 8
+          "Total Boxes": 11
         },
         {
           "Item Name": "Fruit Tarts - 25pcs",
@@ -541,23 +618,27 @@
         },
         {
           "Item Name": "Fruit Tarts - 36pcs",
-          "Total Boxes": 16
+          "Total Boxes": 18
         },
         {
           "Item Name": "Chocolate Bliss",
-          "Total Boxes": 2
+          "Total Boxes": 3
+        },
+        {
+          "Item Name": "Sweet Berry Duo",
+          "Total Boxes": 1
         },
         {
           "Item Name": "The Tropical",
-          "Total Boxes": 4
+          "Total Boxes": 5
         },
         {
           "Item Name": "Tea par tea",
-          "Total Boxes": 6
+          "Total Boxes": 7
         },
         {
           "Item Name": "Christmas Tarts 2026 - 1 set",
-          "Total Boxes": 14
+          "Total Boxes": 15
         },
         {
           "Item Name": "Christmas Tarts 2026 - 3 sets",
@@ -585,16 +666,20 @@
         },
         {
           "Item Name": "ALL",
-          "Total Boxes": 83
+          "Total Boxes": 94
         }
       ],
       "party_summary": [
         {
           "Item Name": "Grand Party Set - Type A: 36 Fruit + 36 Fruit + 25 Cheese",
-          "Total Party Sets": 2
+          "Total Party Sets": 3
         },
         {
           "Item Name": "Party Set - Type B: 36 Cheese + 25 Fruit",
+          "Total Party Sets": 1
+        },
+        {
+          "Item Name": "Premium Party Set",
           "Total Party Sets": 1
         }
       ],
@@ -650,72 +735,72 @@
         "#32022",
         "#32025",
         "#32033",
-        "#32040"
+        "#32040",
+        "#32048",
+        "#32079",
+        "#32096",
+        "#32137"
       ]
     },
-    "22-12-2026": {
+    "23-12-2026": {
       "production_summary": [
         {
           "Flavor": "Strawberry",
-          "Total Qty": 64
+          "Total Qty": 69
         },
         {
           "Flavor": "Kiwi",
-          "Total Qty": 64
+          "Total Qty": 69
         },
         {
           "Flavor": "Lychee",
-          "Total Qty": 54
+          "Total Qty": 52
         },
         {
           "Flavor": "Mango",
-          "Total Qty": 64
+          "Total Qty": 69
         },
         {
           "Flavor": "Blueberry",
-          "Total Qty": 50
+          "Total Qty": 36
         },
         {
           "Flavor": "Peach",
-          "Total Qty": 30
+          "Total Qty": 48
         },
         {
           "Flavor": "Blueberry Cheese",
-          "Total Qty": 59
+          "Total Qty": 56
         },
         {
           "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 58
+          "Total Qty": 53
         },
         {
           "Flavor": "Matcha",
-          "Total Qty": 8
+          "Total Qty": 32
         },
         {
           "Flavor": "Earl Grey",
-          "Total Qty": 8
-        },
-        {
-          "Flavor": "Chocolate Hazelnut",
-          "Total Qty": 16
-        },
-        {
-          "Flavor": "Chocolate Pistachio",
-          "Total Qty": 16
+          "Total Qty": 32
         },
         {
           "Flavor": "Musang King Tart (3pcs)",
-          "Total Qty": 4
+          "Total Qty": 3
+        },
+        {
+          "Flavor": "Mixed Berries Almond Tart 7\" / Candle & Knife",
+          "Total Qty": 1
         }
       ],
       "total_summary": [
         {
           "Category": "Total Custard Tarts",
-          "Total": 326.0
+          "Total": 343.0
         },
         {
           "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 117.0
+          "Total": 109.0
         },
         {
           "Category": "Cheese (Lemon & Strawberry)",
@@ -727,11 +812,11 @@
         },
         {
           "Category": "Total Cheese Tarts",
-          "Total": 117.0
+          "Total": 109.0
         },
         {
           "Category": "Total No. of Premium",
-          "Total": 48.0
+          "Total": 64.0
         },
         {
           "Category": "Total No. of Christmas",
@@ -739,90 +824,324 @@
         },
         {
           "Category": "Total Tart Shells Required",
-          "Total": 491.0
+          "Total": 516.0
         },
         {
           "Category": "Approx Butter Required (kg)",
-          "Total": 7.014
+          "Total": 7.371
         }
       ],
       "box_summary": [
         {
           "Item Name": "Assorted Tarts - 25pcs",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Assorted Tarts - 36pcs",
           "Total Boxes": 2
         },
         {
           "Item Name": "Cheese Tarts - 25pcs",
+          "Total Boxes": 3
+        },
+        {
+          "Item Name": "Fruit Tarts - 16pcs",
+          "Total Boxes": 4
+        },
+        {
+          "Item Name": "Fruit Tarts - 36pcs",
+          "Total Boxes": 6
+        },
+        {
+          "Item Name": "Tea par tea",
+          "Total Boxes": 4
+        },
+        {
+          "Item Name": "Christmas Tarts 2026 - 1 set",
+          "Total Boxes": 7
+        },
+        {
+          "Item Name": "Mixed Berries Almond Tart - 7\" / Candle & Knife",
           "Total Boxes": 1
         },
         {
-          "Item Name": "Cheese Tarts - 36pcs",
+          "Item Name": "Musang King Tart (3pcs)",
+          "Total Boxes": 3
+        },
+        {
+          "Item Name": "ALL",
+          "Total Boxes": 31
+        }
+      ],
+      "party_summary": [
+        {
+          "Item Name": "Party Set - Type A: 36 Fruit + 25 Cheese",
+          "Total Party Sets": 3
+        }
+      ],
+      "order_ids": [
+        "#28909",
+        "#29776",
+        "#30023",
+        "#30915",
+        "#31512",
+        "#31534",
+        "#31609",
+        "#31806",
+        "#31816",
+        "#32023",
+        "#32037",
+        "#32043",
+        "#32045",
+        "#32054",
+        "#32060",
+        "#32103",
+        "#32120",
+        "#32134",
+        "#32135"
+      ]
+    },
+    "27-12-2026": {
+      "production_summary": [
+        {
+          "Flavor": "Strawberry",
+          "Total Qty": 37
+        },
+        {
+          "Flavor": "Kiwi",
+          "Total Qty": 37
+        },
+        {
+          "Flavor": "Lychee",
+          "Total Qty": 37
+        },
+        {
+          "Flavor": "Mango",
+          "Total Qty": 37
+        },
+        {
+          "Flavor": "Blueberry",
+          "Total Qty": 29
+        },
+        {
+          "Flavor": "Peach",
+          "Total Qty": 24
+        },
+        {
+          "Flavor": "Blueberry Cheese",
+          "Total Qty": 39
+        },
+        {
+          "Flavor": "Lotus Biscoff Cheese",
+          "Total Qty": 36
+        }
+      ],
+      "total_summary": [
+        {
+          "Category": "Total Custard Tarts",
+          "Total": 201.0
+        },
+        {
+          "Category": "Cheese (Blueberry & Lotus)",
+          "Total": 75.0
+        },
+        {
+          "Category": "Cheese (Lemon & Strawberry)",
+          "Total": 0.0
+        },
+        {
+          "Category": "Cheese (Apple Crumble)",
+          "Total": 0.0
+        },
+        {
+          "Category": "Total Cheese Tarts",
+          "Total": 75.0
+        },
+        {
+          "Category": "Total No. of Premium",
+          "Total": 0.0
+        },
+        {
+          "Category": "Total No. of Christmas",
+          "Total": 0.0
+        },
+        {
+          "Category": "Total Tart Shells Required",
+          "Total": 276.0
+        },
+        {
+          "Category": "Approx Butter Required (kg)",
+          "Total": 3.943
+        }
+      ],
+      "box_summary": [
+        {
+          "Item Name": "Cheese Tarts - 25pcs",
+          "Total Boxes": 3
+        },
+        {
+          "Item Name": "150pcs Fruit Tarts (bulk)",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Fruit Tarts - 16pcs",
           "Total Boxes": 2
+        },
+        {
+          "Item Name": "Fruit Tarts - 25pcs",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Fruit Tarts - 36pcs",
+          "Total Boxes": 4
+        },
+        {
+          "Item Name": "Christmas Tarts 2026 - 1 set",
+          "Total Boxes": 2
+        },
+        {
+          "Item Name": "ALL",
+          "Total Boxes": 13
+        }
+      ],
+      "party_summary": [
+        {
+          "Item Name": "Party Set - Type A: 36 Fruit + 25 Cheese",
+          "Total Party Sets": 2
+        }
+      ],
+      "order_ids": [
+        "#30379",
+        "#31631",
+        "#31759",
+        "#31817",
+        "#31919",
+        "#31951",
+        "#32020",
+        "#32024",
+        "#32127"
+      ]
+    },
+    "01-01-2027": {
+      "production_summary": [
+        {
+          "Flavor": "Strawberry",
+          "Total Qty": 10
+        },
+        {
+          "Flavor": "Kiwi",
+          "Total Qty": 10
+        },
+        {
+          "Flavor": "Lychee",
+          "Total Qty": 4
+        },
+        {
+          "Flavor": "Mango",
+          "Total Qty": 10
+        },
+        {
+          "Flavor": "Blueberry",
+          "Total Qty": 0
+        },
+        {
+          "Flavor": "Peach",
+          "Total Qty": 6
+        },
+        {
+          "Flavor": "Blueberry Cheese",
+          "Total Qty": 14
+        },
+        {
+          "Flavor": "Lotus Biscoff Cheese",
+          "Total Qty": 14
+        },
+        {
+          "Flavor": "Matcha",
+          "Total Qty": 8
+        },
+        {
+          "Flavor": "Earl Grey",
+          "Total Qty": 8
+        },
+        {
+          "Flavor": "Strawberry Cheesecake",
+          "Total Qty": 8
+        },
+        {
+          "Flavor": "Blueberry Almond",
+          "Total Qty": 8
+        }
+      ],
+      "total_summary": [
+        {
+          "Category": "Total Custard Tarts",
+          "Total": 40.0
+        },
+        {
+          "Category": "Cheese (Blueberry & Lotus)",
+          "Total": 28.0
+        },
+        {
+          "Category": "Cheese (Lemon & Strawberry)",
+          "Total": 8.0
+        },
+        {
+          "Category": "Cheese (Apple Crumble)",
+          "Total": 0.0
+        },
+        {
+          "Category": "Total Cheese Tarts",
+          "Total": 36.0
+        },
+        {
+          "Category": "Total No. of Premium",
+          "Total": 32.0
+        },
+        {
+          "Category": "Total No. of Christmas",
+          "Total": 0.0
+        },
+        {
+          "Category": "Total Tart Shells Required",
+          "Total": 100.0
+        },
+        {
+          "Category": "Approx Butter Required (kg)",
+          "Total": 1.429
+        }
+      ],
+      "box_summary": [
+        {
+          "Item Name": "Assorted Tarts - 36pcs",
+          "Total Boxes": 1
+        },
+        {
+          "Item Name": "Cheese Tarts - 16pcs",
+          "Total Boxes": 1
         },
         {
           "Item Name": "Fruit Tarts - 16pcs",
           "Total Boxes": 1
         },
         {
-          "Item Name": "Fruit Tarts - 25pcs",
-          "Total Boxes": 4
-        },
-        {
-          "Item Name": "Fruit Tarts - 36pcs",
-          "Total Boxes": 5
-        },
-        {
-          "Item Name": "Chocolate Bliss",
-          "Total Boxes": 2
+          "Item Name": "Sweet Berry Duo",
+          "Total Boxes": 1
         },
         {
           "Item Name": "Tea par tea",
           "Total Boxes": 1
         },
         {
-          "Item Name": "Christmas Tarts 2026 - 1 set",
-          "Total Boxes": 4
-        },
-        {
-          "Item Name": "Christmas Tarts 2026 - 3 sets",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Musang King Tart (3pcs)",
-          "Total Boxes": 4
-        },
-        {
           "Item Name": "ALL",
-          "Total Boxes": 27
+          "Total Boxes": 5
         }
       ],
-      "party_summary": [
-        {
-          "Item Name": "Party Set - Type A: 36 Fruit + 25 Cheese",
-          "Total Party Sets": 1
-        },
-        {
-          "Item Name": "Party Set - Type B: 36 Cheese + 25 Fruit",
-          "Total Party Sets": 2
-        }
-      ],
+      "party_summary": [],
       "order_ids": [
-        "#30022",
-        "#30804",
-        "#30819",
-        "#31164",
-        "#31167",
-        "#31193",
-        "#31379",
-        "#31547",
-        "#31666",
-        "#31768",
-        "#32001",
-        "#32012",
-        "#32013",
-        "#32014",
-        "#32021",
-        "#32035"
+        "#29689",
+        "#30290",
+        "#32102"
       ]
     },
     "26-12-2026": {
@@ -980,209 +1299,29 @@
         "#32032"
       ]
     },
-    "27-12-2026": {
-      "production_summary": [
-        {
-          "Flavor": "Strawberry",
-          "Total Qty": 31
-        },
-        {
-          "Flavor": "Kiwi",
-          "Total Qty": 31
-        },
-        {
-          "Flavor": "Lychee",
-          "Total Qty": 31
-        },
-        {
-          "Flavor": "Mango",
-          "Total Qty": 31
-        },
-        {
-          "Flavor": "Blueberry",
-          "Total Qty": 23
-        },
-        {
-          "Flavor": "Peach",
-          "Total Qty": 18
-        },
-        {
-          "Flavor": "Blueberry Cheese",
-          "Total Qty": 26
-        },
-        {
-          "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 24
-        }
-      ],
-      "total_summary": [
-        {
-          "Category": "Total Custard Tarts",
-          "Total": 165.0
-        },
-        {
-          "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 50.0
-        },
-        {
-          "Category": "Cheese (Lemon & Strawberry)",
-          "Total": 0.0
-        },
-        {
-          "Category": "Cheese (Apple Crumble)",
-          "Total": 0.0
-        },
-        {
-          "Category": "Total Cheese Tarts",
-          "Total": 50.0
-        },
-        {
-          "Category": "Total No. of Premium",
-          "Total": 0.0
-        },
-        {
-          "Category": "Total No. of Christmas",
-          "Total": 0.0
-        },
-        {
-          "Category": "Total Tart Shells Required",
-          "Total": 215.0
-        },
-        {
-          "Category": "Approx Butter Required (kg)",
-          "Total": 3.071
-        }
-      ],
-      "box_summary": [
-        {
-          "Item Name": "Cheese Tarts - 25pcs",
-          "Total Boxes": 2
-        },
-        {
-          "Item Name": "150pcs Fruit Tarts (bulk)",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Fruit Tarts - 16pcs",
-          "Total Boxes": 2
-        },
-        {
-          "Item Name": "Fruit Tarts - 25pcs",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Fruit Tarts - 36pcs",
-          "Total Boxes": 3
-        },
-        {
-          "Item Name": "Christmas Tarts 2026 - 1 set",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "ALL",
-          "Total Boxes": 10
-        }
-      ],
-      "party_summary": [
-        {
-          "Item Name": "Party Set - Type A: 36 Fruit + 25 Cheese",
-          "Total Party Sets": 1
-        }
-      ],
-      "order_ids": [
-        "#30379",
-        "#31631",
-        "#31759",
-        "#31817",
-        "#31919",
-        "#31951",
-        "#32020",
-        "#32024"
-      ]
-    },
     "21-12-2026": {
       "production_summary": [
         {
-          "Flavor": "Strawberry",
-          "Total Qty": 39
-        },
-        {
-          "Flavor": "Kiwi",
-          "Total Qty": 39
-        },
-        {
-          "Flavor": "Lychee",
-          "Total Qty": 39
-        },
-        {
-          "Flavor": "Mango",
-          "Total Qty": 39
-        },
-        {
-          "Flavor": "Blueberry",
-          "Total Qty": 39
-        },
-        {
-          "Flavor": "Peach",
-          "Total Qty": 24
-        },
-        {
-          "Flavor": "Blueberry Cheese",
-          "Total Qty": 29
-        },
-        {
-          "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 64
-        },
-        {
-          "Flavor": "Passion Fruit",
-          "Total Qty": 16
-        },
-        {
-          "Flavor": "Lemon Cheese",
-          "Total Qty": 16
-        },
-        {
-          "Flavor": "Matcha",
-          "Total Qty": 32
-        },
-        {
-          "Flavor": "Earl Grey",
-          "Total Qty": 32
-        },
-        {
           "Flavor": "Strawberry Cheesecake",
-          "Total Qty": 16
+          "Total Qty": 8
         },
         {
           "Flavor": "Blueberry Almond",
-          "Total Qty": 16
-        },
-        {
-          "Flavor": "Chocolate Hazelnut",
-          "Total Qty": 24
-        },
-        {
-          "Flavor": "Chocolate Pistachio",
-          "Total Qty": 40
-        },
-        {
-          "Flavor": "Mixed Berries Almond Tart 7\" / Candle & Knife",
-          "Total Qty": 1
+          "Total Qty": 8
         }
       ],
       "total_summary": [
         {
           "Category": "Total Custard Tarts",
-          "Total": 219.0
+          "Total": 0.0
         },
         {
           "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 93.0
+          "Total": 0.0
         },
         {
           "Category": "Cheese (Lemon & Strawberry)",
-          "Total": 32.0
+          "Total": 8.0
         },
         {
           "Category": "Cheese (Apple Crumble)",
@@ -1190,11 +1329,11 @@
         },
         {
           "Category": "Total Cheese Tarts",
-          "Total": 125.0
+          "Total": 8.0
         },
         {
           "Category": "Total No. of Premium",
-          "Total": 192.0
+          "Total": 16.0
         },
         {
           "Category": "Total No. of Christmas",
@@ -1202,93 +1341,30 @@
         },
         {
           "Category": "Total Tart Shells Required",
-          "Total": 504.0
+          "Total": 16.0
         },
         {
           "Category": "Approx Butter Required (kg)",
-          "Total": 7.2
+          "Total": 0.229
         }
       ],
       "box_summary": [
         {
-          "Item Name": "Cheese Tarts - 16pcs",
-          "Total Boxes": 2
-        },
-        {
-          "Item Name": "Cheese Tarts - 25pcs",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Cheese Tarts - 36pcs / Lotus Biscoff Cheese only",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Fruit Tarts - 25pcs",
-          "Total Boxes": 3
-        },
-        {
-          "Item Name": "Fruit Tarts - 36pcs",
-          "Total Boxes": 4
-        },
-        {
-          "Item Name": "Chocolate Bliss",
-          "Total Boxes": 3
-        },
-        {
-          "Item Name": "Chocolate Bliss - Chocolate Pistachio only",
-          "Total Boxes": 1
-        },
-        {
           "Item Name": "Sweet Berry Duo",
-          "Total Boxes": 2
-        },
-        {
-          "Item Name": "The Tropical",
-          "Total Boxes": 2
-        },
-        {
-          "Item Name": "Tea par tea",
-          "Total Boxes": 4
+          "Total Boxes": 1
         },
         {
           "Item Name": "Christmas Tarts 2026 - 1 set",
-          "Total Boxes": 5
-        },
-        {
-          "Item Name": "Golden Pineapple Tarts - 1 bottle",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Mixed Berries Almond Tart - 7\" / Candle & Knife",
           "Total Boxes": 1
         },
         {
           "Item Name": "ALL",
-          "Total Boxes": 30
+          "Total Boxes": 2
         }
       ],
-      "party_summary": [
-        {
-          "Item Name": "Grand Party Set - Type A: 36 Fruit + 36 Fruit + 25 Cheese",
-          "Total Party Sets": 1
-        }
-      ],
+      "party_summary": [],
       "order_ids": [
-        "#29427",
-        "#31156",
-        "#31445",
-        "#31473",
-        "#31525",
-        "#31823",
-        "#31837",
-        "#31841",
-        "#31858",
-        "#31877",
-        "#32004",
-        "#32011",
-        "#32016",
-        "#32017",
-        "#32018"
+        "#31823"
       ]
     },
     "30-12-2026": {
@@ -1408,123 +1484,6 @@
         "#29739",
         "#30782",
         "#31303"
-      ]
-    },
-    "01-01-2027": {
-      "production_summary": [
-        {
-          "Flavor": "Strawberry",
-          "Total Qty": 4
-        },
-        {
-          "Flavor": "Kiwi",
-          "Total Qty": 4
-        },
-        {
-          "Flavor": "Lychee",
-          "Total Qty": 4
-        },
-        {
-          "Flavor": "Mango",
-          "Total Qty": 4
-        },
-        {
-          "Flavor": "Blueberry",
-          "Total Qty": 0
-        },
-        {
-          "Flavor": "Peach",
-          "Total Qty": 0
-        },
-        {
-          "Flavor": "Blueberry Cheese",
-          "Total Qty": 8
-        },
-        {
-          "Flavor": "Lotus Biscoff Cheese",
-          "Total Qty": 8
-        },
-        {
-          "Flavor": "Matcha",
-          "Total Qty": 8
-        },
-        {
-          "Flavor": "Earl Grey",
-          "Total Qty": 8
-        },
-        {
-          "Flavor": "Strawberry Cheesecake",
-          "Total Qty": 8
-        },
-        {
-          "Flavor": "Blueberry Almond",
-          "Total Qty": 8
-        }
-      ],
-      "total_summary": [
-        {
-          "Category": "Total Custard Tarts",
-          "Total": 16.0
-        },
-        {
-          "Category": "Cheese (Blueberry & Lotus)",
-          "Total": 16.0
-        },
-        {
-          "Category": "Cheese (Lemon & Strawberry)",
-          "Total": 8.0
-        },
-        {
-          "Category": "Cheese (Apple Crumble)",
-          "Total": 0.0
-        },
-        {
-          "Category": "Total Cheese Tarts",
-          "Total": 24.0
-        },
-        {
-          "Category": "Total No. of Premium",
-          "Total": 32.0
-        },
-        {
-          "Category": "Total No. of Christmas",
-          "Total": 0.0
-        },
-        {
-          "Category": "Total Tart Shells Required",
-          "Total": 64.0
-        },
-        {
-          "Category": "Approx Butter Required (kg)",
-          "Total": 0.914
-        }
-      ],
-      "box_summary": [
-        {
-          "Item Name": "Cheese Tarts - 16pcs",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Fruit Tarts - 16pcs",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Sweet Berry Duo",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "Tea par tea",
-          "Total Boxes": 1
-        },
-        {
-          "Item Name": "ALL",
-          "Total Boxes": 4
-        }
-      ],
-      "party_summary": [],
-      "order_ids": [
-        "#29689",
-        "#30290"
       ]
     },
     "No Date Tag": {
